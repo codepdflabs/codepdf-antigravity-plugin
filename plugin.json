@@ -1,0 +1,9 @@
+{
+  "name": "codepdf",
+  "author": {
+    "name": "CodePDF",
+    "url": "https://codepdf.dev"
+  },
+  "homepage": "https://codepdf.dev/mcp",
+  "repository": "https://github.com/codepdflabs/codepdf-antigravity-plugin"
+}
